@@ -80,22 +80,6 @@ campuseventservice/
 ```
 
 
-## 📦 API Testing
-
-### Create Event
-
-```http
-POST /events
-```
-
-### Get All Events
-
-```http
-GET /events
-```
-
----
-
 ## 📄 License
 
 This project is created for backend learning, DevOps deployment, and observability practice.
