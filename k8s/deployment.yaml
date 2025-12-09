@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: campusevent-deploy
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: campusevent
+  template:
+    metadata:
+      labels:
+        app: campusevent
+    spec:
+      containers:
+        - name: campusevent
+          image: shivanipathak9/campuseventservice:latest
+          ports:
+            - containerPort: 9090
