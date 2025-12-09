@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: campuseventservice
+spec:
+  type: NodePort
+  selector:
+    app: campuseventservice
+  ports:
+  - port: 80
+    targetPort: 9090
+    nodePort: 30080
